@@ -22,4 +22,4 @@
 ### 🔗 Connect with me:
 
 -   [LinkedIn](https://www.linkedin.com/in/anthonynguyen276/)
--   [Personal Website](https://anthonyhungnguyen.com)
+-   [Personal Website](https://anthonyhungnguyen.github.io/portfolio/)
