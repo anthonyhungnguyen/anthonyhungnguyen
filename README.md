@@ -13,6 +13,12 @@
 
 ---
 
+### 🚀 Projects
+
+- **[Google Cloud PCA Study Guide](https://anthonyhungnguyen.github.io/gcp-pca-study-guide/)** ([repo](https://github.com/anthonyhungnguyen/gcp-pca-study-guide)): an interactive study site for the Google Cloud Professional Cloud Architect exam. A 17-step study path with 12 labs that open with try-first quick checks, plus the four official case studies, flashcards and practice scenarios. Built with plain HTML, ES modules and Tailwind, and deployed on GitHub Pages.
+
+---
+
 ### 🔗 Connect with me:
 
 -   [LinkedIn](https://www.linkedin.com/in/anthonynguyen276/)
